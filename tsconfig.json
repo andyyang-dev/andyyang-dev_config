@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    "verba'timModuleSyntax": false,
     "moduleResolution": "nodenext",
     "esModuleInterop": true,
     "noEmit": true,
